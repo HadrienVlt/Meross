@@ -5,8 +5,8 @@ import os
 from meross_iot.http_api import MerossHttpClient
 from meross_iot.manager import MerossManager
 
-EMAIL = os.environ.get('MEROSS_EMAIL') or "valet.had@gmail.com"
-PASSWORD = os.environ.get('MEROSS_PASSWORD') or ":qL4wrt1,6+R893#2G9."
+EMAIL = os.environ.get('MEROSS_EMAIL') or "your_mail"
+PASSWORD = os.environ.get('MEROSS_PASSWORD') or "your_password_meross_application"
 
 
 async def main():
